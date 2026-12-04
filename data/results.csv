@@ -302,6 +302,7 @@ fis_code,name,date,season,place,nation,category_code,category,discipline,discipl
 250459,Gauti Gudmundsson,2026-12-01,2027,Wanlong Ski Resorts,CHN,FIS,FIS,Giant Slalom,GS,11,11,,63.91,,135725,Alpine Skiing FIS,Men's Giant Slalom,2300,15,1:05.33,1:08.12,2:13.45,+4.42,3.43,,111,70,2:09.03,29.31
 250459,Gauti Gudmundsson,2026-12-02,2027,Wanlong Ski Resorts,CHN,FIS,FIS,Giant Slalom,GS,DNF2,,DNF2,,,135727,Alpine Skiing FIS,Men's Giant Slalom,2301,13,,,,,,Did not finish 2nd run,106,55,2:06.54,33.31
 250459,Gauti Gudmundsson,2026-12-03,2027,Wanlong Ski Resorts,CHN,FIS,FIS,Slalom,SL,DNF2,,DNF2,,,135729,Alpine Skiing FIS,Men's Slalom,2302,13,,,,,,Did not finish 2nd run,114,15,1:33.10,24.27
+250459,Gauti Gudmundsson,2026-12-04,2027,Wanlong Ski Resorts,CHN,FIS,FIS,Slalom,SL,7,7,,,,135731,Alpine Skiing FIS,Men's Slalom,2303,5,48.43,47.18,1:35.61,+3.57,3.88,,114,37,1:32.04,
 250469,Tobias Hansen,2021-11-25,2022,Levi,FIN,FIS,FIS,Slalom,SL,13,13,,79.02,,111635,Alpine Skiing FIS,Men's Slalom,1025,139,57.34,56.55,1:53.89,+6.62,6.17,,56,24,1:47.27,33.97
 250469,Tobias Hansen,2021-11-26,2022,Levi,FIN,FIS,FIS,Slalom,SL,17,17,,79.46,,111637,Alpine Skiing FIS,Men's Slalom,1026,143,54.93,56.98,1:51.91,+6.72,6.39,,59,29,1:45.19,32.82
 250469,Tobias Hansen,2021-11-27,2022,Levi,FIN,FIS,FIS,Giant Slalom,GS,18,18,,74.58,,111639,Alpine Skiing FIS,Men's Giant Slalom,1027,139,1:00.89,1:03.68,2:04.57,+3.72,3.08,,58,52,2:00.85,43.49
@@ -845,6 +846,7 @@ fis_code,name,date,season,place,nation,category_code,category,discipline,discipl
 250474,Jon Erik Sigurdsson,2026-12-01,2027,Wanlong Ski Resorts,CHN,FIS,FIS,Giant Slalom,GS,DNF1,,DNF1,,,135725,Alpine Skiing FIS,Men's Giant Slalom,2300,19,,,,,,Did not finish 1st run,111,70,2:09.03,29.31
 250474,Jon Erik Sigurdsson,2026-12-02,2027,Wanlong Ski Resorts,CHN,FIS,FIS,Giant Slalom,GS,7,7,,66.59,,135727,Alpine Skiing FIS,Men's Giant Slalom,2301,17,1:06.13,1:04.58,2:10.71,+4.17,3.3,,106,55,2:06.54,33.31
 250474,Jon Erik Sigurdsson,2026-12-03,2027,Wanlong Ski Resorts,CHN,FIS,FIS,Slalom,SL,DNF1,,DNF1,,,135729,Alpine Skiing FIS,Men's Slalom,2302,12,,,,,,Did not finish 1st run,114,15,1:33.10,24.27
+250474,Jon Erik Sigurdsson,2026-12-04,2027,Wanlong Ski Resorts,CHN,FIS,FIS,Slalom,SL,DSQ1,,DSQ1,,,135731,Alpine Skiing FIS,Men's Slalom,2303,17,,,,,,Disqualified 1st run,114,37,1:32.04,
 250476,Petur Reidar Petursson,2021-12-11,2022,Alpe Cermis,ITA,CIT,CIT,Giant Slalom,GS,93,93,,198.6,,110626,Alpine Skiing FIS,Men's Giant Slalom,1336,108,1:01.74,59.65,2:01.39,+16.94,16.22,,133,105,1:44.45,34.80
 250476,Petur Reidar Petursson,2021-12-12,2022,Alpe Cermis,ITA,CIT,CIT,Slalom,SL,DNF1,,DNF1,,,110628,Alpine Skiing FIS,Men's Slalom,1340,107,,,,,,Did not finish 1st run,128,67,1:31.50,46.60
 250476,Petur Reidar Petursson,2021-12-15,2022,KnittelTirol Elbigenalp,AUT,FIS,FIS,Slalom,SL,DSQ2,,DSQ2,,,111199,Alpine Skiing FIS,Men's Slalom,447,25,,,,,,Disqualified 2nd run,28,23,1:19.01,36.87
@@ -3756,4 +3758,4 @@ fis_code,name,date,season,place,nation,category_code,category,discipline,discipl
 255524,Mundina Osk Thorgeirsdottir,2026-11-10,2027,Oslo Indoor Skiing Arena,NOR,ENL,Entry League FIS,Slalom,SL,14,14,,400.05,,135286,Alpine Skiing Entry League FIS,Women's Slalom,5435,10,37.09,39.89,1:16.98,+6.74,9.6,,31,22,1:10.24,330.00
 255524,Mundina Osk Thorgeirsdottir,2026-11-11,2027,Oslo Indoor Skiing Arena,NOR,ENL,Entry League FIS,Slalom,SL,DNF2,,DNF2,,,135285,Alpine Skiing Entry League FIS,Women's Slalom,5436,15,,,,,,Did not finish 2nd run,28,20,1:07.21,330.00
 255524,Mundina Osk Thorgeirsdottir,2026-12-02,2027,Nalovardo,SWE,ENL,Entry League FIS,Giant Slalom,GS,38,38,,162.93,,132249,Alpine Skiing Entry League FIS,Women's Giant Slalom,5499,63,56.53,55.64,1:52.17,+9.53,9.28,,65,61,1:42.64,69.15
-255524,Mundina Osk Thorgeirsdottir,2026-12-03,2027,Nalovardo,SWE,ENL,Entry League FIS,Giant Slalom,GS,19,19,,,,132251,Alpine Skiing Entry League FIS,Women's Giant Slalom,5506,48,53.06,51.59,1:44.65,+6.55,6.68,,62,55,1:38.10,
+255524,Mundina Osk Thorgeirsdottir,2026-12-03,2027,Nalovardo,SWE,ENL,Entry League FIS,Giant Slalom,GS,19,19,,139.33,,132251,Alpine Skiing Entry League FIS,Women's Giant Slalom,5506,48,53.06,51.59,1:44.65,+6.55,6.68,,62,55,1:38.10,71.89
