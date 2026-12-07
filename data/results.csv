@@ -2310,6 +2310,7 @@ fis_code,name,date,season,place,nation,category_code,category,discipline,discipl
 250508,Hrafnkell Gauti Brjansson,2026-12-03,2027,Bjorli,NOR,FIS,FIS,Giant Slalom,GS,53,53,,130.93,,135242,Alpine Skiing FIS,Men's Giant Slalom,520,61,1:10.61,1:05.38,2:15.99,+11.38,9.13,,85,62,2:04.61,38.69
 250508,Hrafnkell Gauti Brjansson,2026-12-04,2027,Bjorli,NOR,FIS,FIS,Giant Slalom,GS,DNF1,,DNF1,,,135244,Alpine Skiing FIS,Men's Giant Slalom,525,61,,,,,,Did not finish 1st run,83,38,2:02.77,36.26
 250508,Hrafnkell Gauti Brjansson,2026-12-05,2027,Bjorli,NOR,FIS,FIS,Slalom,SL,DNF1,,DNF1,,,135249,Alpine Skiing FIS,Men's Slalom,538,47,,,,,,Did not finish 1st run,80,20,1:44.69,36.76
+250508,Hrafnkell Gauti Brjansson,2026-12-06,2027,Bjorli,NOR,FIS,FIS,Slalom,SL,DNS1,,DNS1,,,135254,Alpine Skiing FIS,Men's Slalom,545,47,,,,,,Did not start 1st run,76,27,1:42.92,36.48
 250509,Hrafnkell Steinarr Ingvason,2026-01-08,2026,Rjukan,NOR,FIS,FIS,Slalom,SL,79,79,,191.83,,130586,Alpine Skiing FIS,Men's Slalom,1344,93,49.96,52.42,1:42.38,+19.23,23.13,,93,79,1:23.15,23.00
 250509,Hrafnkell Steinarr Ingvason,2026-01-09,2026,Rjukan,NOR,FIS,FIS,Slalom,SL,59,59,,180.22,,130588,Alpine Skiing FIS,Men's Slalom,1345,92,54.19,50.83,1:45.02,+18.61,21.54,,92,59,1:26.41,23.00
 250509,Hrafnkell Steinarr Ingvason,2026-01-10,2026,Rjukan,NOR,FIS,FIS,Giant Slalom,GS,55,55,,244.69,,131067,Alpine Skiing FIS,Men's Giant Slalom,1326,92,1:07.67,1:07.67,2:15.34,+24.36,21.95,,93,56,1:50.98,23.00
@@ -2326,6 +2327,7 @@ fis_code,name,date,season,place,nation,category_code,category,discipline,discipl
 250509,Hrafnkell Steinarr Ingvason,2026-12-02,2027,Nalovardo,SWE,ENL,Entry League FIS,Giant Slalom,GS,73,73,,210.61,,135598,Alpine Skiing Entry League FIS,Men's Giant Slalom,514,160,58.49,55.86,1:54.35,+14.62,14.66,,89,74,1:39.73,62.55
 250509,Hrafnkell Steinarr Ingvason,2026-12-03,2027,Nalovardo,SWE,ENL,Entry League FIS,Giant Slalom,GS,74,74,,202.37,,132252,Alpine Skiing Entry League FIS,Men's Giant Slalom,521,159,53.75,53.36,1:47.11,+13.13,13.97,,89,75,1:33.98,61.26
 250509,Hrafnkell Steinarr Ingvason,2026-12-05,2027,Bjorli,NOR,FIS,FIS,Slalom,SL,DNF1,,DNF1,,,135249,Alpine Skiing FIS,Men's Slalom,538,70,,,,,,Did not finish 1st run,80,20,1:44.69,36.76
+250509,Hrafnkell Steinarr Ingvason,2026-12-06,2027,Bjorli,NOR,FIS,FIS,Slalom,SL,27,27,,202.38,,135254,Alpine Skiing FIS,Men's Slalom,545,70,1:06.26,1:00.05,2:06.31,+23.39,22.73,,76,27,1:42.92,36.48
 250510,Arnar Godi Valsson,2026-02-28,2026,Oddskard,ISL,ENL,Entry League FIS,Slalom,SL,11,11,,890.17,,129839,Alpine Skiing Entry League FIS,Men's Slalom,818,33,1:15.23,1:18.65,2:33.88,+1:20.92,110.91,,13,11,1:12.96,80.53
 250510,Arnar Godi Valsson,2026-02-28,2026,Oddskard,ISL,ENL,Entry League FIS,Giant Slalom,GS,12,12,,629.36,,129841,Alpine Skiing Entry League FIS,Men's Giant Slalom,819,33,1:15.27,1:10.17,2:25.44,+50.61,53.37,,13,12,1:34.83,90.33
 250510,Arnar Godi Valsson,2026-02-28,2026,Oddskard,ISL,ENL,Entry League FIS,Giant Slalom,GS,9,9,,662.42,,129843,Alpine Skiing Entry League FIS,Men's Giant Slalom,820,33,1:09.00,1:10.40,2:19.40,+49.93,55.81,,13,9,1:29.47,98.78
@@ -3698,6 +3700,7 @@ fis_code,name,date,season,place,nation,category_code,category,discipline,discipl
 255509,Iris Heidarsdottir,2026-12-03,2027,Bjorli,NOR,FIS,FIS,Giant Slalom,GS,DNF1,,DNF1,,,135241,Alpine Skiing FIS,Women's Giant Slalom,5505,25,,,,,,Did not finish 1st run,37,26,2:11.41,47.47
 255509,Iris Heidarsdottir,2026-12-04,2027,Bjorli,NOR,FIS,FIS,Giant Slalom,GS,DNF1,,DNF1,,,135243,Alpine Skiing FIS,Women's Giant Slalom,5511,25,,,,,,Did not finish 1st run,37,11,2:10.77,45.94
 255509,Iris Heidarsdottir,2026-12-05,2027,Bjorli,NOR,FIS,FIS,Slalom,SL,DNF1,,DNF1,,,135246,Alpine Skiing FIS,Women's Slalom,5521,21,,,,,,Did not finish 1st run,33,9,1:50.92,52.75
+255509,Iris Heidarsdottir,2026-12-06,2027,Bjorli,NOR,FIS,FIS,Slalom,SL,DNF1,,DNF1,,,135251,Alpine Skiing FIS,Women's Slalom,5528,19,,,,,,Did not finish 1st run,30,8,1:49.04,51.35
 255510,Katrin Maria Jonsdottir,2026-01-24,2026,Akureyri,ISL,ENL,Entry League FIS,Giant Slalom,GS,9,9,,214.65,,129828,Alpine Skiing Entry League FIS,Women's Giant Slalom,5782,12,46.42,45.05,1:31.47,+8.55,10.31,,14,11,1:22.92,110.51
 255510,Katrin Maria Jonsdottir,2026-01-24,2026,Akureyri,ISL,ENL,Entry League FIS,Giant Slalom,GS,10,10,,223.62,,129830,Alpine Skiing Entry League FIS,Women's Giant Slalom,5783,11,44.99,43.71,1:28.70,+9.07,11.39,,12,12,1:19.63,108.58
 255510,Katrin Maria Jonsdottir,2026-01-25,2026,Akureyri,ISL,ENL,Entry League FIS,Slalom,SL,6,6,,151.08,,129832,Alpine Skiing Entry League FIS,Women's Slalom,5784,13,45.08,43.22,1:28.30,+7.75,9.62,,13,8,1:20.55,80.84
@@ -3761,9 +3764,11 @@ fis_code,name,date,season,place,nation,category_code,category,discipline,discipl
 255522,Karitas Sigurdardottir,2026-12-03,2027,Bjorli,NOR,FIS,FIS,Giant Slalom,GS,21,21,,102.5,,135241,Alpine Skiing FIS,Women's Giant Slalom,5505,38,1:11.71,1:06.86,2:18.57,+7.16,5.45,,37,26,2:11.41,47.47
 255522,Karitas Sigurdardottir,2026-12-04,2027,Bjorli,NOR,FIS,FIS,Giant Slalom,GS,DNF1,,DNF1,,,135243,Alpine Skiing FIS,Women's Giant Slalom,5511,36,,,,,,Did not finish 1st run,37,11,2:10.77,45.94
 255522,Karitas Sigurdardottir,2026-12-05,2027,Bjorli,NOR,FIS,FIS,Slalom,SL,DNF1,,DNF1,,,135246,Alpine Skiing FIS,Women's Slalom,5521,28,,,,,,Did not finish 1st run,33,9,1:50.92,52.75
+255522,Karitas Sigurdardottir,2026-12-06,2027,Bjorli,NOR,FIS,FIS,Slalom,SL,DNF1,,DNF1,,,135251,Alpine Skiing FIS,Women's Slalom,5528,26,,,,,,Did not finish 1st run,30,8,1:49.04,51.35
 255524,Mundina Osk Thorgeirsdottir,2026-11-10,2027,Oslo Indoor Skiing Arena,NOR,ENL,Entry League FIS,Slalom,SL,DNF1,,DNF1,,,135281,Alpine Skiing Entry League FIS,Women's Slalom,5434,28,,,,,,Did not finish 1st run,31,26,1:08.62,330.00
 255524,Mundina Osk Thorgeirsdottir,2026-11-10,2027,Oslo Indoor Skiing Arena,NOR,ENL,Entry League FIS,Slalom,SL,14,14,,400.05,,135286,Alpine Skiing Entry League FIS,Women's Slalom,5435,10,37.09,39.89,1:16.98,+6.74,9.6,,31,22,1:10.24,330.00
 255524,Mundina Osk Thorgeirsdottir,2026-11-11,2027,Oslo Indoor Skiing Arena,NOR,ENL,Entry League FIS,Slalom,SL,DNF2,,DNF2,,,135285,Alpine Skiing Entry League FIS,Women's Slalom,5436,15,,,,,,Did not finish 2nd run,28,20,1:07.21,330.00
 255524,Mundina Osk Thorgeirsdottir,2026-12-02,2027,Nalovardo,SWE,ENL,Entry League FIS,Giant Slalom,GS,38,38,,162.93,,132249,Alpine Skiing Entry League FIS,Women's Giant Slalom,5499,63,56.53,55.64,1:52.17,+9.53,9.28,,65,61,1:42.64,69.15
 255524,Mundina Osk Thorgeirsdottir,2026-12-03,2027,Nalovardo,SWE,ENL,Entry League FIS,Giant Slalom,GS,19,19,,139.33,,132251,Alpine Skiing Entry League FIS,Women's Giant Slalom,5506,48,53.06,51.59,1:44.65,+6.55,6.68,,62,55,1:38.10,71.89
 255524,Mundina Osk Thorgeirsdottir,2026-12-05,2027,Bjorli,NOR,FIS,FIS,Slalom,SL,8,8,,161.47,,135246,Alpine Skiing FIS,Women's Slalom,5521,35,1:02.88,1:04.56,2:07.44,+16.52,14.89,,33,9,1:50.92,52.75
+255524,Mundina Osk Thorgeirsdottir,2026-12-06,2027,Bjorli,NOR,FIS,FIS,Slalom,SL,8,8,,160.54,,135251,Alpine Skiing FIS,Women's Slalom,5528,33,1:04.11,1:01.24,2:05.35,+16.31,14.96,,30,8,1:49.04,51.35
