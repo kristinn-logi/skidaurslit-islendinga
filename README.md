@@ -118,7 +118,7 @@ This checks the metrics computed by `app/metrics.js` against the reference value
 
 The dashboard is served by GitHub Pages straight from `app/`. Publishing is done by the workflow in `.github/workflows/refresh.yml`.
 
-**Schedule.** The workflow scrapes FIS and rebuilds the data every day at 22:00 UTC from October to April, and on Mondays at 22:00 UTC from May to September. You can also start it at any time from the Actions tab ("Refresh data and deploy" → **Run workflow**) or with `gh workflow run refresh.yml`. A push to `main` skips the scrape and only redeploys the site.
+**Schedule.** The workflow scrapes FIS and rebuilds the data three times a day (06:17, 14:17 and 22:17 UTC) from October to April, and on Mondays at 22:17 UTC from May to September. GitHub often starts scheduled runs hours late, so the times are approximate. You can also start it at any time from the Actions tab ("Refresh data and deploy" → **Run workflow**) or with `gh workflow run refresh.yml`. A push to `main` skips the scrape and only redeploys the site.
 
 **Where things live.** The CSVs in `data/` and `app/data.js` are committed to the repo. When a refresh changes them, `github-actions[bot]` commits them as `data: refresh YYYY-MM-DD`. The scrape cache (`data/cache/`) is not committed. It lives in the Actions cache, and GitHub evicts it after 7 days without use. Without the cache the next run downloads everything again, which takes about 10–15 minutes.
 

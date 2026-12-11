@@ -2,10 +2,13 @@ name: Refresh data and deploy
 
 on:
   schedule:
-    # Season (Oct–Apr): every day at 22:00 UTC
-    - cron: "0 22 * 1-4,10-12 *"
-    # Off-season (May–Sep): Mondays at 22:00 UTC
-    - cron: "0 22 * 5-9 1"
+    # GitHub starts scheduled runs late, often by many hours and most of all
+    # on the hour, so use an odd minute and run several times a day in season.
+    # Season (Oct–Apr): 06:17, 14:17 and 22:17 UTC. European races are in by
+    # the afternoon, and North American ones by the next morning.
+    - cron: "17 6,14,22 * 1-4,10-12 *"
+    # Off-season (May–Sep): Mondays at 22:17 UTC
+    - cron: "17 22 * 5-9 1"
   workflow_dispatch: {}
   push:
     branches: [main]
