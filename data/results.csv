@@ -307,6 +307,7 @@ fis_code,name,date,season,place,nation,category_code,category,discipline,discipl
 250459,Gauti Gudmundsson,2026-12-09,2027,Wanlong Ski Resorts,CHN,FEC,Far East Cup,Giant Slalom,GS,22,22,,49.48,9.0,135735,Alpine Skiing Far East Cup,Men's Giant Slalom,2305,18,1:03.12,1:06.24,2:09.36,+4.27,3.41,,101,48,2:05.09,15.00
 250459,Gauti Gudmundsson,2026-12-10,2027,Wanlong Ski Resorts,CHN,FEC,Far East Cup,Slalom,SL,DNF2,,DNF2,,,135737,Alpine Skiing Far East Cup,Men's Slalom,2306,38,,,,,,Did not finish 2nd run,113,41,1:33.44,16.96
 250459,Gauti Gudmundsson,2026-12-11,2027,Wanlong Ski Resorts,CHN,FEC,Far East Cup,Slalom,SL,DNF2,,DNF2,,,135739,Alpine Skiing Far East Cup,Men's Slalom,2307,33,,,,,,Did not finish 2nd run,106,44,1:30.56,15.86
+250459,Gauti Gudmundsson,2026-12-14,2027,Sun Peaks,CAN,NAC,Nor-Am Cup,Giant Slalom,GS,DNQ1,,DNQ1,,,132023,Alpine Skiing Nor-Am Cup,Men's Giant Slalom,611,43,,,,,,Did not qualify for 2nd run,119,50,1:40.42,24.02
 250469,Tobias Hansen,2021-11-25,2022,Levi,FIN,FIS,FIS,Slalom,SL,13,13,,79.02,,111635,Alpine Skiing FIS,Men's Slalom,1025,139,57.34,56.55,1:53.89,+6.62,6.17,,56,24,1:47.27,33.97
 250469,Tobias Hansen,2021-11-26,2022,Levi,FIN,FIS,FIS,Slalom,SL,17,17,,79.46,,111637,Alpine Skiing FIS,Men's Slalom,1026,143,54.93,56.98,1:51.91,+6.72,6.39,,59,29,1:45.19,32.82
 250469,Tobias Hansen,2021-11-27,2022,Levi,FIN,FIS,FIS,Giant Slalom,GS,18,18,,74.58,,111639,Alpine Skiing FIS,Men's Giant Slalom,1027,139,1:00.89,1:03.68,2:04.57,+3.72,3.08,,58,52,2:00.85,43.49
@@ -855,6 +856,7 @@ fis_code,name,date,season,place,nation,category_code,category,discipline,discipl
 250474,Jon Erik Sigurdsson,2026-12-09,2027,Wanlong Ski Resorts,CHN,FEC,Far East Cup,Giant Slalom,GS,DNS2,,DNS2,,,135735,Alpine Skiing Far East Cup,Men's Giant Slalom,2305,38,,,,,,Did not start 2nd run,101,48,2:05.09,15.00
 250474,Jon Erik Sigurdsson,2026-12-10,2027,Wanlong Ski Resorts,CHN,FEC,Far East Cup,Slalom,SL,DNF2,,DNF2,,,135737,Alpine Skiing Far East Cup,Men's Slalom,2306,43,,,,,,Did not finish 2nd run,113,41,1:33.44,16.96
 250474,Jon Erik Sigurdsson,2026-12-11,2027,Wanlong Ski Resorts,CHN,FEC,Far East Cup,Slalom,SL,DNF2,,DNF2,,,135739,Alpine Skiing Far East Cup,Men's Slalom,2307,38,,,,,,Did not finish 2nd run,106,44,1:30.56,15.86
+250474,Jon Erik Sigurdsson,2026-12-14,2027,Sun Peaks,CAN,NAC,Nor-Am Cup,Giant Slalom,GS,DNQ1,,DNQ1,,,132023,Alpine Skiing Nor-Am Cup,Men's Giant Slalom,611,56,,,,,,Did not qualify for 2nd run,119,50,1:40.42,24.02
 250476,Petur Reidar Petursson,2021-12-11,2022,Alpe Cermis,ITA,CIT,CIT,Giant Slalom,GS,93,93,,198.6,,110626,Alpine Skiing FIS,Men's Giant Slalom,1336,108,1:01.74,59.65,2:01.39,+16.94,16.22,,133,105,1:44.45,34.80
 250476,Petur Reidar Petursson,2021-12-12,2022,Alpe Cermis,ITA,CIT,CIT,Slalom,SL,DNF1,,DNF1,,,110628,Alpine Skiing FIS,Men's Slalom,1340,107,,,,,,Did not finish 1st run,128,67,1:31.50,46.60
 250476,Petur Reidar Petursson,2021-12-15,2022,KnittelTirol Elbigenalp,AUT,FIS,FIS,Slalom,SL,DSQ2,,DSQ2,,,111199,Alpine Skiing FIS,Men's Slalom,447,25,,,,,,Disqualified 2nd run,28,23,1:19.01,36.87
@@ -1629,6 +1631,8 @@ fis_code,name,date,season,place,nation,category_code,category,discipline,discipl
 250481,Matthias Kristinsson,2026-11-29,2027,Levi,FIN,FIS,FIS,Slalom,SL,DNF1,,DNF1,,,132179,Alpine Skiing FIS,Men's Slalom,513,43,,,,,,Did not finish 1st run,89,35,1:46.18,33.73
 250481,Matthias Kristinsson,2026-11-30,2027,Levi,FIN,FIS,FIS,Giant Slalom,GS,DNF2,,DNF2,,,132174,Alpine Skiing FIS,Men's Giant Slalom,487,45,,,,,,Did not finish 2nd run,93,55,2:02.66,26.18
 250481,Matthias Kristinsson,2026-12-01,2027,Levi,FIN,FIS,FIS,Giant Slalom,GS,DNF1,,DNF1,,,132176,Alpine Skiing FIS,Men's Giant Slalom,496,50,,,,,,Did not finish 1st run,84,66,1:56.32,32.34
+250481,Matthias Kristinsson,2026-12-14,2027,Valle di Casies/Gsies,ITA,FIS,FIS,Slalom,SL,DNF1,,DNF1,,,134148,Alpine Skiing FIS,Men's Slalom,616,52,,,,,,Did not finish 1st run,84,40,1:17.81,30.66
+250481,Matthias Kristinsson,2026-12-15,2027,Valle di Casies/Gsies,ITA,FIS,FIS,Slalom,SL,7,7,,44.07,,134150,Alpine Skiing FIS,Men's Slalom,634,53,41.91,39.81,1:21.72,+1.55,1.93,,70,30,1:20.17,29.96
 250482,Marteinn Heidarsson,2022-01-04,2022,Tarvisio,ITA,NJR,National Junior Race,Slalom,SL,36,36,,211.27,,110382,Alpine Skiing National Junior Race,Men's Slalom,1369,96,56.77,1:00.94,1:57.71,+19.65,20.04,,80,40,1:38.06,64.99
 250482,Marteinn Heidarsson,2022-01-09,2022,Bormio,ITA,NJR,National Junior Race,Slalom,SL,31,31,,164.18,,112023,Alpine Skiing FIS,Men's Slalom,1234,96,47.96,48.94,1:36.90,+11.01,12.82,,58,33,1:25.89,70.60
 250482,Marteinn Heidarsson,2022-01-29,2022,Reykjavik,ISL,ENL,Entry League FIS,Slalom,SL,DNF2,,DNF2,,,112858,Alpine Skiing Entry League FIS,Men's Slalom,1292,11,,,,,,Did not finish 2nd run,17,14,1:05.18,106.74
@@ -1904,6 +1908,8 @@ fis_code,name,date,season,place,nation,category_code,category,discipline,discipl
 250489,Andri Kari Unnarsson,2026-11-29,2027,Levi,FIN,FIS,FIS,Slalom,SL,18,18,,67.9,,132179,Alpine Skiing FIS,Men's Slalom,513,75,54.52,56.63,1:51.15,+4.97,4.68,,89,35,1:46.18,33.73
 250489,Andri Kari Unnarsson,2026-11-30,2027,Levi,FIN,FIS,FIS,Giant Slalom,GS,DNF2,,DNF2,,,132174,Alpine Skiing FIS,Men's Giant Slalom,487,86,,,,,,Did not finish 2nd run,93,55,2:02.66,26.18
 250489,Andri Kari Unnarsson,2026-12-01,2027,Levi,FIN,FIS,FIS,Giant Slalom,GS,28,28,,72.02,,132176,Alpine Skiing FIS,Men's Giant Slalom,496,80,1:00.06,1:00.83,2:00.89,+4.57,3.93,,84,66,1:56.32,32.34
+250489,Andri Kari Unnarsson,2026-12-14,2027,Valle di Casies/Gsies,ITA,FIS,FIS,Slalom,SL,DNF1,,DNF1,,,134148,Alpine Skiing FIS,Men's Slalom,616,94,,,,,,Did not finish 1st run,84,40,1:17.81,30.66
+250489,Andri Kari Unnarsson,2026-12-15,2027,Valle di Casies/Gsies,ITA,FIS,FIS,Slalom,SL,DNF1,,DNF1,,,134150,Alpine Skiing FIS,Men's Slalom,634,83,,,,,,Did not finish 1st run,70,30,1:20.17,29.96
 250492,Olafur Kristinn Sveinsson,2024-01-19,2024,Akureyri,ISL,ENL,Entry League FIS,Slalom,SL,5,5,,138.38,,121974,Alpine Skiing Entry League FIS,Men's Slalom,931,26,43.73,48.75,1:32.48,+6.89,8.05,,12,8,1:25.59,79.61
 250492,Olafur Kristinn Sveinsson,2024-01-20,2024,Akureyri,ISL,ENL,Entry League FIS,Giant Slalom,GS,8,8,,167.68,,121978,Alpine Skiing Entry League FIS,Men's Giant Slalom,933,10,37.46,36.64,1:14.10,+4.97,7.19,,12,12,1:09.13,95.07
 250492,Olafur Kristinn Sveinsson,2024-01-20,2024,Akureyri,ISL,ENL,Entry League FIS,Giant Slalom,GS,7,7,,178.34,,121980,Alpine Skiing Entry League FIS,Men's Giant Slalom,934,24,38.53,38.02,1:16.55,+5.79,8.18,,12,11,1:10.76,95.70
@@ -3140,6 +3146,8 @@ fis_code,name,date,season,place,nation,category_code,category,discipline,discipl
 255482,Eyrun Erla Gestsdottir,2026-11-29,2027,Levi,FIN,FIS,FIS,Slalom,SL,14,14,,81.06,,132180,Alpine Skiing FIS,Women's Slalom,5494,27,57.19,55.30,1:52.49,+6.90,6.53,,36,17,1:45.59,33.36
 255482,Eyrun Erla Gestsdottir,2026-11-30,2027,Levi,FIN,FIS,FIS,Giant Slalom,GS,DNF1,,DNF1,,,132173,Alpine Skiing FIS,Women's Giant Slalom,5478,28,,,,,,Did not finish 1st run,34,23,2:11.16,42.21
 255482,Eyrun Erla Gestsdottir,2026-12-01,2027,Levi,FIN,FIS,FIS,Giant Slalom,GS,24,24,,95.06,,132175,Alpine Skiing FIS,Women's Giant Slalom,5482,26,1:05.24,1:05.14,2:10.38,+7.00,5.67,,32,29,2:03.38,37.76
+255482,Eyrun Erla Gestsdottir,2026-12-14,2027,Valle di Casies/Gsies,ITA,FIS,FIS,Slalom,SL,14,14,,86.82,,134149,Alpine Skiing FIS,Women's Slalom,5592,19,44.74,44.15,1:28.89,+5.82,7.01,,33,24,1:23.07,35.68
+255482,Eyrun Erla Gestsdottir,2026-12-15,2027,Valle di Casies/Gsies,ITA,FIS,FIS,Slalom,SL,DNF1,,DNF1,,,134151,Alpine Skiing FIS,Women's Slalom,5607,17,,,,,,Did not finish 1st run,28,15,1:22.05,38.43
 255483,Thordis Helga Gretarsdottir,2022-12-18,2023,Pichl-Reiteralm,AUT,NJR,National Junior Race,Slalom,SL,DSQ1,,DSQ1,,,117088,Alpine Skiing National Junior Race,Women's Slalom,5328,36,,,,,,Disqualified 1st run,38,18,1:38.08,54.78
 255483,Thordis Helga Gretarsdottir,2022-12-18,2023,Pichl-Reiteralm,AUT,NJR,National Junior Race,Slalom,SL,21,21,,184.56,,117090,Alpine Skiing National Junior Race,Women's Slalom,5329,37,1:03.07,58.13,2:01.20,+17.43,16.8,,38,22,1:43.77,61.94
 255483,Thordis Helga Gretarsdottir,2022-12-19,2023,Alleghe,ITA,NJR,National Junior Race,Giant Slalom,GS,60,60,,173.99,,117541,Alpine Skiing National Junior Race,Women's Giant Slalom,6827,71,1:01.58,1:00.01,2:01.59,+13.10,12.07,,78,68,1:48.49,52.03
@@ -3273,6 +3281,8 @@ fis_code,name,date,season,place,nation,category_code,category,discipline,discipl
 255483,Thordis Helga Gretarsdottir,2026-11-29,2027,Levi,FIN,FIS,FIS,Slalom,SL,DNF1,,DNF1,,,132180,Alpine Skiing FIS,Women's Slalom,5494,25,,,,,,Did not finish 1st run,36,17,1:45.59,33.36
 255483,Thordis Helga Gretarsdottir,2026-11-30,2027,Levi,FIN,FIS,FIS,Giant Slalom,GS,DNF2,,DNF2,,,132173,Alpine Skiing FIS,Women's Giant Slalom,5478,25,,,,,,Did not finish 2nd run,34,23,2:11.16,42.21
 255483,Thordis Helga Gretarsdottir,2026-12-01,2027,Levi,FIN,FIS,FIS,Giant Slalom,GS,22,22,,91.05,,132175,Alpine Skiing FIS,Women's Giant Slalom,5482,23,1:05.04,1:04.85,2:09.89,+6.51,5.28,,32,29,2:03.38,37.76
+255483,Thordis Helga Gretarsdottir,2026-12-14,2027,Valle di Casies/Gsies,ITA,FIS,FIS,Slalom,SL,DNF2,,DNF2,,,134149,Alpine Skiing FIS,Women's Slalom,5592,17,,,,,,Did not finish 2nd run,33,24,1:23.07,35.68
+255483,Thordis Helga Gretarsdottir,2026-12-15,2027,Valle di Casies/Gsies,ITA,FIS,FIS,Slalom,SL,DNF2,,DNF2,,,134151,Alpine Skiing FIS,Women's Slalom,5607,16,,,,,,Did not finish 2nd run,28,15,1:22.05,38.43
 255484,Laufey Petra Thorgeirsdottir,2022-12-19,2023,Trysil,NOR,FIS,FIS,Giant Slalom,GS,45,45,,301.5,,116099,Alpine Skiing FIS,Women's Giant Slalom,6039,90,1:15.93,1:16.14,2:32.07,+32.28,26.95,,87,45,1:59.79,29.33
 255484,Laufey Petra Thorgeirsdottir,2022-12-20,2023,Trysil,NOR,FIS,FIS,Giant Slalom,GS,44,44,,376.41,,116101,Alpine Skiing FIS,Women's Giant Slalom,6040,91,1:24.53,1:28.08,2:52.61,+43.69,33.89,,84,44,2:08.92,34.13
 255484,Laufey Petra Thorgeirsdottir,2022-12-21,2023,Trysil,NOR,FIS,FIS,Slalom,SL,DNF1,,DNF1,,,116235,Alpine Skiing FIS,Women's Slalom,6041,92,,,,,,Did not finish 1st run,86,42,1:39.43,27.08
