@@ -1214,6 +1214,8 @@ fis_code,name,date,season,place,nation,category_code,category,discipline,discipl
 250477,Bjarni Thor Hauksson,2026-04-21,2026,Geilo,NOR,FIS,FIS,Giant Slalom,GS,33,33,,58.7,,130739,Alpine Skiing FIS,Men's Giant Slalom,1393,18,54.33,49.96,1:44.29,+3.56,3.53,,123,90,1:40.73,23.00
 250477,Bjarni Thor Hauksson,2026-04-22,2026,Hemsedal,NOR,FIS,FIS,Super G,SG,40,40,,86.25,,130682,Alpine Skiing FIS,Men's Super G,1357,103,,,1:04.20,+3.24,5.31,,112,110,1:00.96,23.00
 250477,Bjarni Thor Hauksson,2026-04-22,2026,Hemsedal,NOR,NC,National Championships,Super G,SG,53,53,,100.02,,131440,Alpine Skiing National Championships,Men's Super G,2162,104,,,1:04.91,+4.09,6.72,,113,111,1:00.82,20.00
+250477,Bjarni Thor Hauksson,2026-12-30,2027,Telfs Seewaldalm,AUT,FIS,FIS,Slalom,SL,11,11,,51.95,,134227,Alpine Skiing FIS,Men's Slalom,464,12,50.41,47.57,1:37.98,+2.75,2.89,,65,37,1:35.23,30.87
+250477,Bjarni Thor Hauksson,2026-12-30,2027,Telfs Seewaldalm,AUT,FIS,FIS,Slalom,SL,12,12,,51.84,,134228,Alpine Skiing FIS,Men's Slalom,471,14,51.88,48.83,1:40.71,+2.89,2.95,,63,41,1:37.82,30.27
 250478,Stefan Gislason,2021-12-15,2022,KnittelTirol Elbigenalp,AUT,FIS,FIS,Slalom,SL,DNF2,,DNF2,,,111199,Alpine Skiing FIS,Men's Slalom,447,28,,,,,,Did not finish 2nd run,28,23,1:19.01,36.87
 250478,Stefan Gislason,2021-12-16,2022,KnittelTirol Elbigenalp,AUT,FIS,FIS,Slalom,SL,21,21,,180.1,,111201,Alpine Skiing FIS,Men's Slalom,448,26,47.28,44.83,1:32.11,+14.59,18.82,,26,21,1:17.52,42.71
 250478,Stefan Gislason,2021-12-28,2022,Gsiesertal/Valle Casies,ITA,FIS,FIS,Slalom,SL,21,21,,202.36,,110754,Alpine Skiing FIS,Men's Slalom,1362,38,46.77,44.85,1:31.62,+16.36,21.74,,37,21,1:15.26,43.67
@@ -1641,6 +1643,8 @@ fis_code,name,date,season,place,nation,category_code,category,discipline,discipl
 250481,Matthias Kristinsson,2026-12-15,2027,Valle di Casies/Gsies,ITA,FIS,FIS,Slalom,SL,7,7,,44.07,,134150,Alpine Skiing FIS,Men's Slalom,634,53,41.91,39.81,1:21.72,+1.55,1.93,,70,30,1:20.17,29.96
 250481,Matthias Kristinsson,2026-12-18,2027,Obereggen,ITA,EC,European Cup,Slalom,SL,DNF2,,DNF2,,,131761,Alpine Skiing European Cup,Men's Slalom,351,72,,,,,,Did not finish 2nd run,105,42,1:43.96,15.00
 250481,Matthias Kristinsson,2026-12-19,2027,Val di Fassa,ITA,EC,European Cup,Slalom,SL,DNF2,,DNF2,,,131762,Alpine Skiing European Cup,Men's Slalom,352,67,,,,,,Did not finish 2nd run,99,45,1:53.66,15.00
+250481,Matthias Kristinsson,2026-12-30,2027,Telfs Seewaldalm,AUT,FIS,FIS,Slalom,SL,DNF1,,DNF1,,,134227,Alpine Skiing FIS,Men's Slalom,464,5,,,,,,Did not finish 1st run,65,37,1:35.23,30.87
+250481,Matthias Kristinsson,2026-12-30,2027,Telfs Seewaldalm,AUT,FIS,FIS,Slalom,SL,15,15,,56.46,,134228,Alpine Skiing FIS,Men's Slalom,471,13,52.11,49.22,1:41.33,+3.51,3.59,,63,41,1:37.82,30.27
 250482,Marteinn Heidarsson,2022-01-04,2022,Tarvisio,ITA,NJR,National Junior Race,Slalom,SL,36,36,,211.27,,110382,Alpine Skiing National Junior Race,Men's Slalom,1369,96,56.77,1:00.94,1:57.71,+19.65,20.04,,80,40,1:38.06,64.99
 250482,Marteinn Heidarsson,2022-01-09,2022,Bormio,ITA,NJR,National Junior Race,Slalom,SL,31,31,,164.18,,112023,Alpine Skiing FIS,Men's Slalom,1234,96,47.96,48.94,1:36.90,+11.01,12.82,,58,33,1:25.89,70.60
 250482,Marteinn Heidarsson,2022-01-29,2022,Reykjavik,ISL,ENL,Entry League FIS,Slalom,SL,DNF2,,DNF2,,,112858,Alpine Skiing Entry League FIS,Men's Slalom,1292,11,,,,,,Did not finish 2nd run,17,14,1:05.18,106.74
